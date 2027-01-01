@@ -4,7 +4,7 @@
   "title": "Regional Price Index: Multi-Channel Digital Subscription Prices by Country",
   "description": "Local list prices of 101 digital subscriptions, games and devices (143 plan tiers) across 33 storefronts and four checkout channels (iOS App Store, Google Play, direct web, Steam), with FX-converted USD, tax- and gift-card-adjusted landed cost, IMF PPP and work-hour affordability, payment friction and a four-tier verification flag. Every row was observed on an official storefront or vendor page within 30 days of the snapshot; storefronts not yet observed are omitted, never estimated. Snapshot 2027.01.01.",
   "version": "2027.01",
-  "created": "2027-01-01T06:12:45Z",
+  "created": "2027-01-01T09:48:35Z",
   "homepage": "https://regionalpriceindex.com/open-data/",
   "keywords": [
     "regional pricing",
@@ -35,7 +35,7 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "hash": "sha256:64cf07ef909033fc46820158b2f837d00b15f9a4f9b7920b3aeb9b26aa9756fb",
+      "hash": "sha256:c709837d8e84e9abe922f7b682aec7c4d39b9a8088452c558edd67489228b532",
       "schema": {
         "fields": [
           {
@@ -169,7 +169,7 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "hash": "sha256:9dfb1ebc33cce0b3d8015f0723d5bc54e0cf3aa483b10d2b1c4c94360efb21f5",
+      "hash": "sha256:6dbbe775cb9b8d4a4d52ab04cb4f77240cefd8aa4b516743febabd64a8380764",
       "schema": {
         "fields": [
           {
@@ -264,7 +264,7 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "hash": "sha256:11b0a47d0ef6d37569891c94851dc31981a0bf9733034a18f40fdb887b3707ba",
+      "hash": "sha256:3c781822e7273f9cb1be193ef1a5a8b76289e63c95669f4bc8ecdd5ce35b6647",
       "schema": {
         "fields": [
           {

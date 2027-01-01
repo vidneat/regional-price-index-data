@@ -627,6 +627,7 @@ clash-royale,bucket-of-gems,TR,ios,2027-01-01,549.0,TRY,10.5876
 clash-royale,bucket-of-gems,US,ios,2026-12-13,9.99,USD,9.99
 clash-royale,bucket-of-gems,ZA,ios,2026-12-13,199.99,ZAR,11.1128
 clash-royale,diamond-pass,AE,ios,2026-12-13,44.99,AED,12.2505
+clash-royale,diamond-pass,AR,ios,2027-01-01,11.99,USD,11.99
 clash-royale,diamond-pass,AU,ios,2026-12-13,17.99,AUD,11.6772
 clash-royale,diamond-pass,BR,ios,2027-01-01,74.9,BRL,13.1007
 clash-royale,diamond-pass,CA,ios,2026-12-13,16.99,CAD,11.7841
@@ -965,9 +966,10 @@ deezer,premium,AR,ios,2027-01-01,13.99,USD,13.99
 deezer,premium,AU,ios,2027-01-01,18.49,AUD,11.9805
 deezer,premium,BR,ios,2027-01-01,29.9,BRL,5.2298
 deezer,premium,CA,ios,2027-01-01,14.99,CAD,10.3798
+deezer,premium,CH,ios,2027-01-01,18.95,CHF,21.7201
 deezer,premium,CL,ios,2027-01-01,6490.0,CLP,6.3399
 deezer,premium,CO,ios,2027-01-01,23900.0,COP,6.8984
-deezer,premium,DE,ios,2027-01-01,14.99,EUR,15.8476
+deezer,premium,DE,ios,2027-01-01,11.99,EUR,12.676
 deezer,premium,ES,ios,2027-01-01,14.99,EUR,15.8476
 deezer,premium,FR,ios,2027-01-01,14.99,EUR,15.8476
 deezer,premium,GB,ios,2027-01-01,14.99,GBP,19.0294
@@ -976,6 +978,7 @@ deezer,premium,IT,ios,2027-01-01,14.99,EUR,15.8476
 deezer,premium,JP,ios,2027-01-01,1580.0,JPY,9.7088
 deezer,premium,KZ,ios,2027-01-01,7590.0,KZT,16.7566
 deezer,premium,MX,ios,2027-01-01,169.0,MXN,8.441
+deezer,premium,MY,ios,2027-01-01,74.9,MYR,17.92
 deezer,premium,NG,ios,2027-01-01,12200.0,NGN,8.7837
 deezer,premium,NL,ios,2027-01-01,14.99,EUR,15.8476
 deezer,premium,PH,ios,2027-01-01,749.0,PHP,11.6438
@@ -1268,6 +1271,29 @@ factorio,standard,UA,steam,2026-12-09,300.0,UAH,6.6118
 factorio,standard,US,steam,2026-12-09,35.0,USD,35
 factorio,standard,VN,steam,2026-12-09,450000.0,VND,17.3182
 factorio,standard,ZA,steam,2026-12-09,300.0,ZAR,16.67
+filmora,pro,DE,ios,2027-01-01,11.99,EUR,12.676
+filmora,pro,EG,ios,2027-01-01,599.99,EGP,11.2437
+filmora,pro,ES,ios,2027-01-01,11.99,EUR,12.676
+filmora,pro,GB,ios,2027-01-01,9.99,GBP,12.6821
+filmora,pro,ID,ios,2027-01-01,199000.0,IDR,10.7586
+filmora,pro,IN,ios,2027-01-01,999.0,INR,10.67
+filmora,pro,JP,ios,2027-01-01,1800.0,JPY,11.0607
+filmora,pro,KZ,ios,2027-01-01,5990.0,KZT,13.2243
+filmora,pro,MX,ios,2027-01-01,229.0,MXN,11.4378
+filmora,pro,MY,ios,2027-01-01,49.9,MYR,11.9387
+filmora,pro,NG,ios,2027-01-01,17900.0,NGN,12.8875
+filmora,pro,NL,ios,2027-01-01,11.99,EUR,12.676
+filmora,pro,PH,ios,2027-01-01,599.0,PHP,9.3119
+filmora,pro,PK,ios,2027-01-01,2900.0,PKR,10.4993
+filmora,pro,PL,ios,2027-01-01,59.99,PLN,14.2909
+filmora,pro,SA,ios,2027-01-01,49.99,SAR,13.3307
+filmora,pro,SG,ios,2027-01-01,14.98,SGD,11.4946
+filmora,pro,TH,ios,2027-01-01,399.0,THB,11.711
+filmora,pro,TR,ios,2027-01-01,499.99,TRY,9.6424
+filmora,pro,UA,ios,2027-01-01,12.99,USD,12.99
+filmora,pro,US,ios,2027-01-01,10.99,USD,10.99
+filmora,pro,VN,ios,2027-01-01,299000.0,VND,11.4968
+filmora,pro,ZA,ios,2027-01-01,229.99,ZAR,12.7637
 gemini,advanced,AE,ios,2026-12-09,76.99,AED,20.9639
 gemini,advanced,AR,ios,2026-10-19,19.99,USD,19.99
 gemini,advanced,AU,ios,2026-12-09,32.99,AUD,21.4136
@@ -1301,6 +1327,7 @@ gemini,advanced,SG,ios,2026-12-09,28.9,SGD,22.1981
 gemini,advanced,TH,ios,2026-12-09,750.0,THB,22.1184
 gemini,advanced,TR,ios,2026-10-19,869.99,TRY,17.4154
 gemini,advanced,TR,ios,2026-12-04,999.99,TRY,19.301
+gemini,advanced,UA,ios,2027-01-01,19.99,USD,19.99
 gemini,advanced,US,ios,2026-10-19,19.99,USD,19.99
 gemini,advanced,VN,ios,2026-12-09,489000.0,VND,18.8191
 gemini,advanced,ZA,ios,2026-12-09,429.99,ZAR,23.8931
@@ -2605,7 +2632,6 @@ nordvpn,monthly-plan,NG,ios,2026-12-23,22400.0,NGN,16.1121
 nordvpn,monthly-plan,NL,ios,2026-12-09,13.99,EUR,14.8152
 nordvpn,monthly-plan,NL,ios,2026-12-24,14.99,EUR,15.8742
 nordvpn,monthly-plan,NL,ios,2026-12-26,13.99,EUR,14.8152
-nordvpn,monthly-plan,PK,ios,2026-12-18,3900.0,PKR,14.1071
 nordvpn,monthly-plan,PL,ios,2026-12-17,54.99,PLN,13.1038
 nordvpn,monthly-plan,SA,ios,2026-12-09,51.99,SAR,13.864
 nordvpn,monthly-plan,SG,ios,2026-12-09,18.98,SGD,14.5786
@@ -2639,6 +2665,7 @@ notion,plus,SA,ios,2026-12-09,49.99,SAR,13.3307
 notion,plus,SG,ios,2026-12-09,17.98,SGD,13.8105
 notion,plus,TH,ios,2026-12-09,399.0,THB,11.767
 notion,plus,TR,ios,2026-10-19,499.99,TRY,10.0088
+notion,plus,UA,ios,2027-01-01,14.99,USD,14.99
 notion,plus,US,ios,2026-10-19,11.99,USD,11.99
 notion,plus,US,web,2027-01-01,10.0,USD,10
 notion,plus,VN,ios,2026-12-09,299000.0,VND,11.507
@@ -2742,6 +2769,7 @@ photoroom,pro,AR,ios,2027-01-01,3.99,USD,3.99
 photoroom,pro,AU,ios,2027-01-01,14.99,AUD,9.7127
 photoroom,pro,BR,ios,2027-01-01,14.9,BRL,2.6062
 photoroom,pro,CA,ios,2027-01-01,14.99,CAD,10.3798
+photoroom,pro,CH,ios,2027-01-01,6.0,CHF,6.8771
 photoroom,pro,CL,ios,2027-01-01,5990.0,CLP,5.8515
 photoroom,pro,CO,ios,2027-01-01,19900.0,COP,5.7438
 photoroom,pro,DE,ios,2027-01-01,8.99,EUR,9.5043
@@ -2772,6 +2800,7 @@ photoroom,pro,ZA,ios,2027-01-01,69.99,ZAR,3.8842
 picsart,gold,AE,ios,2027-01-01,29.99,AED,8.1661
 picsart,gold,AR,ios,2027-01-01,4.99,USD,4.99
 picsart,gold,AU,ios,2027-01-01,18.99,AUD,12.3045
+picsart,gold,BR,ios,2027-01-01,31.9,BRL,5.5796
 picsart,gold,CA,ios,2027-01-01,13.99,CAD,9.6873
 picsart,gold,CH,ios,2027-01-01,5.0,CHF,5.7309
 picsart,gold,CL,ios,2027-01-01,2900.0,CLP,2.8329
@@ -2904,6 +2933,7 @@ pokemon-go,pokecoins-14500,SA,ios,2026-12-13,449.99,SAR,119.9973
 pokemon-go,pokecoins-14500,SG,ios,2026-12-13,148.98,SGD,114.4317
 pokemon-go,pokecoins-14500,TH,ios,2026-12-13,1920.0,THB,56.6232
 pokemon-go,pokecoins-14500,US,ios,2026-12-13,99.99,USD,99.99
+pokemon-go,pokecoins-14500,ZA,ios,2027-01-01,999.99,ZAR,55.4963
 proton-drive,plus,AE,ios,2026-12-09,13.99,AED,3.8094
 proton-drive,plus,AR,ios,2026-12-09,3.49,USD,3.49
 proton-drive,plus,AU,ios,2026-12-09,7.99,AUD,5.1863
@@ -3623,7 +3653,10 @@ strava,subscriber,MX,ios,2027-01-01,119.0,MXN,5.9437
 strava,subscriber,MY,ios,2027-01-01,29.9,MYR,7.1537
 strava,subscriber,NG,ios,2027-01-01,2900.0,NGN,2.0879
 strava,subscriber,NL,ios,2027-01-01,10.99,EUR,11.6187
+strava,subscriber,PH,ios,2027-01-01,219.0,PHP,3.4045
 strava,subscriber,PK,ios,2027-01-01,920.0,PKR,3.3308
+strava,subscriber,PL,ios,2027-01-01,19.99,PLN,4.7621
+strava,subscriber,SA,ios,2027-01-01,32.99,SAR,8.7973
 strava,subscriber,SG,ios,2027-01-01,9.98,SGD,7.658
 strava,subscriber,TH,ios,2027-01-01,175.0,THB,5.1364
 strava,subscriber,TR,ios,2027-01-01,129.99,TRY,2.5069
@@ -3915,6 +3948,7 @@ windscribe,pro,SA,ios,2026-12-09,39.99,SAR,10.664
 windscribe,pro,SG,ios,2026-12-09,12.98,SGD,9.97
 windscribe,pro,TH,ios,2026-12-09,299.0,THB,8.8179
 windscribe,pro,TR,ios,2026-12-09,499.99,TRY,9.6504
+windscribe,pro,UA,ios,2027-01-01,9.99,USD,9.99
 windscribe,pro,US,ios,2026-12-09,8.99,USD,8.99
 windscribe,pro,VN,ios,2026-12-09,299000.0,VND,11.507
 windscribe,pro,ZA,ios,2026-12-09,199.99,ZAR,11.1128

@@ -6,9 +6,9 @@ Local list prices of 101 digital subscriptions, games and devices (143 plan tier
 
 ## Files
 
-- `prices.csv`: 4234 rows
+- `prices.csv`: 4239 rows
 - `countries.csv`: 33 storefronts
-- `history.csv`: 4144 price points
+- `history.csv`: 4178 price points
 - `prices.json`, `datapackage.json`, `.zenodo.json`, `dataset-metadata.json`
 
 Every row was observed on an official storefront or vendor page; routes not yet observed are omitted.
